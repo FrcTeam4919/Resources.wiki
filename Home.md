@@ -15,20 +15,19 @@ This Wiki links to templates and information the team has captured over the year
 ### Process Template for Team Ronin Robot Design
 * Define Requirements 
 *  Game Decomposition - scoring points and playing the game
-*  Use Cases
-*  Alternative Designs
-*  Brainstorming
-*  First...?  Alternative Designs
-*  Include Drivetrain
+ * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
+ * Alternative Designs (Brainstorming)
+ * First...?  Alternative Designs
+ * Include Drivetrain
 * Final Design
-*  Description
-*  Scale Drawing Side View
-*  Scale Drawing Top View
+  * Description
+  * Scale Drawing Side View
+  * Scale Drawing Top View
 * Control System Design
-*  Control Signals Map
-*  Power Schematic
-*  Signal Schematic
-*  Pneumatic Schematic
+ * Control Signals Map
+ * Power Schematic
+ * Signal Schematic
+ * Pneumatic Schematic
 * BOM
 
 ## Drive Systems
