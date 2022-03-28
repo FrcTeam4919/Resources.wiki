@@ -8,7 +8,7 @@ This Wiki links to templates and information the team has captured over the year
 * Define Requirements 
   * Game Decomposition - scoring points and playing the game
   * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
-  * Alternative Designs (Brainstorming)
+* Alternative Designs (Brainstorming)
   * First, Second, Third, ...  Alternative Designs
     * Include Drivetrain
 * Final Design
