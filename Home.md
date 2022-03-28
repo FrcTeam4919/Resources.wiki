@@ -6,10 +6,10 @@ This Wiki links to templates and information the team has captured over the year
 ![](https://frcteam4919.github.io/2019/System%20Engineering%20V.png)
 ### Process Template for Team Ronin Robot Design
 * Define Requirements 
- * Game Decomposition - scoring points and playing the game
- * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
- * Alternative Designs (Brainstorming)
- * First, Second, Third, ...  Alternative Designs
+  * Game Decomposition - scoring points and playing the game
+  * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
+  * Alternative Designs (Brainstorming)
+  * First, Second, Third, ...  Alternative Designs
     * Include Drivetrain
 * Final Design
   * Description
