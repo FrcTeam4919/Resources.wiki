@@ -6,21 +6,24 @@ This Wiki links to templates and information the team has captured over the year
 ![](https://frcteam4919.github.io/2019/System%20Engineering%20V.png)
 ### Process Template for Team Ronin Robot Design
 * Define Requirements 
-  * Game Decomposition - scoring points and playing the game
-  * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
-* Alternative Designs (Brainstorming)
-  * First, Second, Third, ...  Alternative Designs
-    * Include Drivetrain
+  * Game Decomposition - scoring points, ranking points, and how Team Ronin want to play the game
+  * Use Cases (Verbs: What will the Robot, Human Players, and Operators do? autonomous and teleop)
+  * Prioritize Use Cases by difficulty to do (play), difficulty to implement, points and ranking points earned
+* Alternative Designs (Include drivetrain type and game elements in rough top and side views)
+  * Consider First, Second, Third, ...  Alternative Designs
 * Final Design
-  * Description
+  * Description of Design (Drivetrain, Game Elements, Motors, Pneumatics, Operator Interface)
   * Scale Drawing Side View
   * Scale Drawing Top View
+  * Sensors and Control Signals Map (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
+  * Schedule/Rough BOM/Estimated Weight
 * Control System Design
- * Control Signals Map
  * Power Schematic
  * Signal Schematic
  * Pneumatic Schematic
-* BOM
+* Software Design
+  * [Software Team Process](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
+* Final BOM, Name, Pictures
 
 ## Drive Systems
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
@@ -35,6 +38,13 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 ## CAN Bus System
 * [CAN Bus 2021](https://github.com/FrcTeam4919/Robot2021/wiki)
 
+## Competition
+* [Checklist](https://github.com/FrcTeam4919/GettingStarted/wiki/Checklist)
+* [Battery Info](https://github.com/FrcTeam4919/GettingStarted/wiki/Battery-Chargers-and-Testers)
+* [Battery Log Template](https://github.com/FrcTeam4919/GettingStarted/blob/master/BatteryLogTemplate.md)
+* [Controls Packing list](https://github.com/FrcTeam4919/GettingStarted/wiki/Control-Team-to-Competition)
 
+## Other
+*  [Pneumatics Manual](http://www.firstinspires.org/resource-library/frc/pneumatics-manual)
 
 
