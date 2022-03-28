@@ -14,25 +14,24 @@ This Wiki links to templates and information the team has captured over the year
 * Project management => Cost, Schedule, Performance
 ### Process Template for Team Ronin Robot Design
 * Define Requirements 
-* * Game Decomposition - scoring points and playing the game
-* * Use Cases
-* Alternative Designs
- * Brainstorming
- * First...?  Alternative Designs
- * Include Drivetrain
- * Final Design
-   * Description
-* Scale Drawings
-* Scale Drawing Side View
-* Scale Drawing Top View
+*  Game Decomposition - scoring points and playing the game
+*  Use Cases
+*  Alternative Designs
+*  Brainstorming
+*  First...?  Alternative Designs
+*  Include Drivetrain
+* Final Design
+*  Description
+*  Scale Drawing Side View
+*  Scale Drawing Top View
 * Control System Design
-* Control Signals Map
-* Power Schematic
-* Signal Schematic
-* Pneumatic Schematic
+*  Control Signals Map
+*  Power Schematic
+*  Signal Schematic
+*  Pneumatic Schematic
 * BOM
 
-##Drive Systems
+## Drive Systems
 [Swerve Drive from 2021](https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive)
 
 ## Computer Vision
