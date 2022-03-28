@@ -18,11 +18,12 @@ This Wiki links to templates and information the team has captured over the year
   * Sensors and Control Signals Map (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
   * Schedule/Rough BOM/Estimated Weight
 * Control System Design
- * Power Schematic
- * Signal Schematic
- * Pneumatic Schematic
-* Software Design
-  * [Software Team Process](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
+  * Power Schematic
+  * Signal Schematic
+  * Pneumatic Schematic
+* Software Implementation [Software Team Process](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
+  * Create Repository: Robot_YEAR e.g. Robot_2020
+  * Create subsystems and commands in RobotBuilder from Sensors and Control Signals Map
 * Final BOM, Name, Pictures
 
 ## Drive Systems
