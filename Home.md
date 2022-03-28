@@ -4,17 +4,9 @@ This Wiki links to templates and information the team has captured over the year
 
 ## System Engineering
 ![](https://frcteam4919.github.io/2019/System%20Engineering%20V.png)
-### System Engineering Toolkit
-* Processes
-* Decomposition
-* Use Cases
-* Alternative designs
-* Models: Prototypes, drawings, equations, schematics
-* Unit Testing
-* Project management => Cost, Schedule, Performance
 ### Process Template for Team Ronin Robot Design
 * Define Requirements 
-*  Game Decomposition - scoring points and playing the game
+ * Game Decomposition - scoring points and playing the game
  * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
  * Alternative Designs (Brainstorming)
  * First, Second, Third, ...  Alternative Designs
