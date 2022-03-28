@@ -17,8 +17,8 @@ This Wiki links to templates and information the team has captured over the year
 *  Game Decomposition - scoring points and playing the game
  * Use Cases (Verbs: What will the Robot, Human Players, and Operators do?)
  * Alternative Designs (Brainstorming)
- * First...?  Alternative Designs
- * Include Drivetrain
+ * First, Second, Third, ...  Alternative Designs
+    * Include Drivetrain
 * Final Design
   * Description
   * Scale Drawing Side View
