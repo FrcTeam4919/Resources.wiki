@@ -24,15 +24,15 @@ This Wiki links to templates and information the team has captured over the year
 
 ## Drive Systems
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
-[Swerve Drive from 2021](https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive)
-[Drive Straight Gyro Systems 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Gyro-Sensor-Resources)
+* [Swerve Drive from 2021](https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive)
+* [Drive Straight Gyro Systems 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Gyro-Sensor-Resources)
 
 ## Computer Vision
-[Computer Vision 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Computer-Vision-Resources)
-[UltraSonic Sensors 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Ultra-Sonic-Sensor-Resources)
+* [Computer Vision 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Computer-Vision-Resources)
+* [UltraSonic Sensors 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Ultra-Sonic-Sensor-Resources)
 
 ## CAN Bus System
-[CAN Bus 2021](https://github.com/FrcTeam4919/Robot2021/wiki)
+* [CAN Bus 2021](https://github.com/FrcTeam4919/Robot2021/wiki)
 
 
 
