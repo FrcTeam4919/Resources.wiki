@@ -17,11 +17,11 @@ This Wiki links to templates and information the team has captured over the year
 * * Game Decomposition - scoring points and playing the game
 * * Use Cases
 * Alternative Designs
-* * Brainstorming
-* * First...?  Alternative Designs
-* * Include Drivetrain
-* * Final Design
-* Description
+ * Brainstorming
+ * First...?  Alternative Designs
+ * Include Drivetrain
+ * Final Design
+   * Description
 * Scale Drawings
 * Scale Drawing Side View
 * Scale Drawing Top View
