@@ -4,7 +4,7 @@ This Wiki links to templates and information the team has captured over the year
 
 ## System Engineering
 ![](https://frcteam4919.github.io/2019/System%20Engineering%20V.png)
-### Process Template for Team Ronin Robot Design
+## Process Template for Team Ronin Robot Design
 * Define Requirements 
   * Game Decomposition - scoring points, ranking points, and how Team Ronin want to play the game
   * Use Cases (Verbs: What will the Robot, Human Players, and Operators do? autonomous and teleop)
@@ -27,14 +27,14 @@ This Wiki links to templates and information the team has captured over the year
   * Define subsystems and commands for RobotBuilder from Sensors and Control Signals Map
 * Final BOM, Name, Pictures
 
-### Drive Systems
+## Drive Systems
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
 * [Swerve Drive 2021](https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive)
 * [Swerve Drive 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Swerve-Drive)
 * [CAN Bus 2021](https://github.com/FrcTeam4919/Robot2021/wiki)
 * [Drive Straight Gyro Systems 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Gyro-Sensor-Resources)
 
-### Mechanical Resources (Drive Train)
+## Mechanical Resources (Drive Train)
 * http://www.firstinspires.org/resource-library/frc/mechanical-resources
 * http://link.vex.com/vexpro/jvn-design-calculator
 * http://motors.vex.com. Introduction at https://motors.vex.com/introduction
@@ -51,7 +51,7 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 * [Controls Packing list](https://github.com/FrcTeam4919/GettingStarted/wiki/Control-Team-to-Competition)
 
 ## Other
-*  [Pneumatics Manual](http://www.firstinspires.org/resource-library/frc/pneumatics-manual)
+* [Pneumatics Manual](http://www.firstinspires.org/resource-library/frc/pneumatics-manual)
 * Link to nifty connectors received in the 2014 KOP : [3M](http://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)
 
 
