@@ -31,7 +31,7 @@ This Wiki links to templates and information the team has captured over the year
   * Define subsystems and commands for RobotBuilder from Sensors and Control Signals Map
 * Final BOM, Name, Pictures
 
-## Drive Systems
+## Drive Systems Resources
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
 * [Swerve Drive 2021](https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive)
 * [Swerve Drive 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Swerve-Drive)
@@ -44,17 +44,17 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 * http://motors.vex.com. Introduction at https://motors.vex.com/introduction
 * https://www.vexrobotics.com/vexpro/examples-guides
 
-## Computer Vision
+## Computer Vision Resources
 * [Computer Vision 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Computer-Vision-Resources)
 * [UltraSonic Sensors 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Ultra-Sonic-Sensor-Resources)
 
-## Competition
+## Competition Resources
 * [Checklist](https://github.com/FrcTeam4919/GettingStarted/wiki/Checklist)
 * [Battery Info](https://github.com/FrcTeam4919/GettingStarted/wiki/Battery-Chargers-and-Testers)
 * [Battery Log Template](https://github.com/FrcTeam4919/GettingStarted/blob/master/BatteryLogTemplate.md)
 * [Controls Packing list](https://github.com/FrcTeam4919/GettingStarted/wiki/Control-Team-to-Competition)
 
-## Other
+## Other Resources
 * [Pneumatics Manual](http://www.firstinspires.org/resource-library/frc/pneumatics-manual)
 * Link to nifty connectors received in the 2014 KOP : [3M](http://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)
 
