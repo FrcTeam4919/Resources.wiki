@@ -17,10 +17,15 @@ This Wiki links to templates and information the team has captured over the year
   * Scale Drawing Top View
   * Sensors and Control Signals Map (Operator Console and/or S/W->RoboRio I/O->Motors/Pneumatics/Sensors)
   * Schedule/Rough BOM/Estimated Weight
-* Control System Design
+* Build Implementation
+  * Scale drawings of drivetrain and each Game element
+  * Prototype drivetrain and game elements
+  * Updated materials to BOM
+* Control System Implementation
   * Power Schematic
   * Signal Schematic
   * Pneumatic Schematic
+  * Updated materials to BOM
 * Software Implementation [Software Team Process](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
   * Create Repository: Robot_YEAR e.g. Robot_2020
   * Update software: Development computers, driver stations, control components: RoboRio, Radio, PCM, etc.
