@@ -23,6 +23,7 @@ This Wiki links to templates and information the team has captured over the year
   * Pneumatic Schematic
 * Software Implementation [Software Team Process](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
   * Create Repository: Robot_YEAR e.g. Robot_2020
+  * Update software: Development computers, driver stations, control components: RoboRio, Radio, PCM, etc.
   * Define subsystems and commands for RobotBuilder from Sensors and Control Signals Map
 * Final BOM, Name, Pictures
 
