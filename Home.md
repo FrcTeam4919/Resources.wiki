@@ -22,9 +22,8 @@ This Wiki links to templates and information the team has captured over the year
   * Prototype drivetrain and game elements
   * Updated materials to BOM
 * Control System Implementation
-  * Power Schematic
-  * Signal Schematic
-  * Pneumatic Schematic
+  * Power, signal, and pneumatic Schematics
+  * Physical layout drawing
   * Updated materials to BOM
 * Software Implementation [Software Team Process](https://github.com/FrcTeam4919/GettingStarted/wiki/Software-Team-Processes)
   * Create Repository: Robot_YEAR e.g. Robot_2020
