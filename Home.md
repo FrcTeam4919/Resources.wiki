@@ -33,6 +33,12 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 * [CAN Bus 2021](https://github.com/FrcTeam4919/Robot2021/wiki)
 * [Drive Straight Gyro Systems 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Gyro-Sensor-Resources)
 
+### Mechanical Resources (Drive Train)
+* http://www.firstinspires.org/resource-library/frc/mechanical-resources
+* http://link.vex.com/vexpro/jvn-design-calculator
+* http://motors.vex.com. Introduction at https://motors.vex.com/introduction
+* https://www.vexrobotics.com/vexpro/examples-guides
+
 ## Computer Vision
 * [Computer Vision 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Computer-Vision-Resources)
 * [UltraSonic Sensors 2020](https://github.com/FrcTeam4919/Robot_2020/wiki/Ultra-Sonic-Sensor-Resources)
