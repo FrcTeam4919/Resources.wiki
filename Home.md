@@ -8,7 +8,7 @@ This Wiki links to templates and information the team has captured over the year
 * Define Requirements 
   * Game Decomposition - scoring points, ranking points, and how Team Ronin want to play the game
   * Use Cases (Verbs: What will the Robot, Human Players, and Operators do? autonomous and teleop)
-  * Prioritize Use Cases by difficulty to do (play), difficulty to implement, points and ranking points earned
+  * Prioritize Use Cases by difficulty to do during game, complexity to implement, points and ranking points earned
 * Alternative Designs (Include drivetrain type and game elements in rough top and side views)
   * Consider First, Second, Third, ...  Alternative Designs
 * Final Design
