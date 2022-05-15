@@ -1,5 +1,5 @@
 # Battery Testers
-* [CBA IV](http://www.westmountainradio.com/product_info.php?products_id=cba4) $179
+* [Computerized Battery Analyzer CBA IV](http://www.westmountainradio.com/product_info.php?products_id=cba4) $179
 * [Battery Beak](https://www.ctr-electronics.com/battery-beak.html) $ 79.99
 
 # Battery Chargers/Maintainers
