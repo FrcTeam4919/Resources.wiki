@@ -47,9 +47,6 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | bimba large position| | |4| |
 
 
-# Batteries
-
-
 # Mechanical
 ## Motors
 
