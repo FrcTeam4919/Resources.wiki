@@ -25,7 +25,7 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 * [Battery Log Template](https://github.com/FrcTeam4919/GettingStarted/blob/master/BatteryLogTemplate.md)
 * [Controls Packing list](https://github.com/FrcTeam4919/GettingStarted/wiki/Control-Team-to-Competition)
 
-## Other Resources
+# Controls Resources
 * [Pneumatics Manual](http://www.firstinspires.org/resource-library/frc/pneumatics-manual)
 * Link to nifty connectors received in the 2014 KOP : [3M](http://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)
 
