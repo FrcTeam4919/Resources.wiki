@@ -3,8 +3,8 @@
 This Wiki links to templates and information the team has captured over the years and now organized on this page.
 # FIRST Robotics Resources
 
-[WPILib](https://docs.wpilib.org/en/stable/)
-[FirstInspires Resource Library](https://www.firstinspires.org/resource-library?flagged=All&combine=&field_content_type_value%5B%5D=first_robotics_competition&field_resource_library_tags_tid=All&field_resource_library_tags_tid=All&sort_by=created_1)
+* [WPILib](https://docs.wpilib.org/en/stable/)
+* [FirstInspires Resource Library](https://www.firstinspires.org/resource-library?flagged=All&combine=&field_content_type_value%5B%5D=first_robotics_competition&field_resource_library_tags_tid=All&field_resource_library_tags_tid=All&sort_by=created_1)
 
 # Drive Systems Resources
 This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
