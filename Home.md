@@ -7,7 +7,7 @@ This Wiki links to templates and information the team has captured over the year
 * FirstInspires Resource Library [https://www.firstinspires.org/resource-library](https://www.firstinspires.org/resource-library?flagged=All&combine=&field_content_type_value%5B%5D=first_robotics_competition&field_resource_library_tags_tid=All&field_resource_library_tags_tid=All&sort_by=created_1)
 
 # Drive Systems Resources
-This reference may be helpful for determining which fuses to use for a motor: [VEX Robotics Motor Table](Http://motors.vex.com). Any motor with a max power of greater than 330 should be on the 40A breaker.
+This reference may be helpful for determining which fuses to use for a motor: VEX Robotics Motor Table: Http://motors.vex.com. Any motor with a max power of greater than 330 should be on the 40A breaker.
 * Swerve Drive 2021 [https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive](https://github.com/FrcTeam4919/Robot2021/wiki/Swerve-Drive)
 * Swerve Drive 2020 [https://github.com/FrcTeam4919/Robot_2020/wiki/Swerve-Drive](https://github.com/FrcTeam4919/Robot_2020/wiki/Swerve-Drive)
 * CAN Bus 2021 [https://github.com/FrcTeam4919/Robot2021/wiki](https://github.com/FrcTeam4919/Robot2021/wiki)
