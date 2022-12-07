@@ -25,7 +25,7 @@ This reference may be helpful for determining which fuses to use for a motor: [V
 * Encoders: https://github.com/FrcTeam4919/Resources/wiki/Encoders
 
 # Competition Resources
-* Checklist: https://github.com/FrcTeam4919/GettingStarted/wiki/Checklist
+* Checklist: https://github.com/FrcTeam4919/GettingStarted/wiki/C.-Competition-Checklist
 * Battery Info: https://github.com/FrcTeam4919/Resources/wiki/Batteries:-Charging-and-Testing
 * Battery Log Template: https://github.com/FrcTeam4919/GettingStarted/blob/master/BatteryLogTemplate.md
 * Competition Packing list: https://github.com/FrcTeam4919/GettingStarted/wiki/B.-Competition-Packing-List
