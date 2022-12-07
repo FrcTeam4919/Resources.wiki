@@ -39,3 +39,25 @@
 1. Evaluate 2021 measures
 1. Purchase one or two Real-Pro RS3s depending on competition needs 
 2. When we start winning regionals, purchase CBA to characterize batteries for competition/non competition use 
+
+# Battery Cart
+## Requirements
+The battery cart will mostly be stored until competition. For Competition, it used to transport batteries to pit, store and charge the batteries between rounds.
+
+* It needs to 
+* hold all the competition batteries
+* hold all the chargers
+* configuration need to  
+  * allow for easy connection of batteries to the chargers 
+  * good cable management, so wires do not get in the way when storing or removing batteries
+  * not bend or strain the battery cables or connections 
+  * allow for quick checking of battery charge status
+  * place to track battery usage for matches 
+* be storable 
+* be transportable 
+* be stable when transporting or storing 
+
+## Examples
+* upright vs flat,
+* http://www.killerbees33.com/wp-content/uploads/2020/11/Battery%20Cart%20Build%20Instructions.pdf and https://www.chiefdelphi.com/t/killer-bees-frc-battery-cart/389013
+* 
