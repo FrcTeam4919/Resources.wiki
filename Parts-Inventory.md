@@ -46,7 +46,7 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | PHD cylinders | 4.5 inch | |2|
 | PHD cylinders | 6.5 inch | |2|
 | Bimba shifters | 2 inch | |2||
-| Bimba shifters | 4 inch | |1||
+| Bimba shifters | 4 inch | |2||
 | Bimba shifters | 12 inch | |4||
 
 
