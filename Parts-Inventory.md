@@ -40,11 +40,14 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 ## Cylinders
 | Part Name or Description | Stroke | Volume | Qty  | Weight | 
 | -------------------------- | ----- | ----------- | -------- | -------- | 
-| SMC cylinder  | | | 4 |
-| 2 PHD cylinders | | |3|
-| Bimba shifters | | |4||
-| PHD 2 1/2 inch throw | | |1|
-| bimba large position| | |4| |
+| SMC cylinder  | 5 inch | | 2 |
+| SMC cylinder  | 7 inch | | 4 |
+| PHD cylinders | 2.5 inch | |1|
+| PHD cylinders | 4.5 inch | |2|
+| PHD cylinders | 6.5 inch | |2|
+| Bimba shifters | 2 inch | |2||
+| Bimba shifters | 4 inch | |1||
+| Bimba shifters | 12 inch | |4||
 
 
 # Mechanical
