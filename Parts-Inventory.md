@@ -23,7 +23,7 @@ This page is for tracking the location of important parts.
 | Ultrasonic sensor MB1013 |1|
 | CRV |1| What is this? |
 
-Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/pdf/Victor-SP-Talon-SRX-Info-Sheet.pdf
+Note: Victor SP is less capable version of Talon SRX which has encoder port 
 
 # Pneumatic Controls
 | Part Name or Description | Qty  | Weight | 
