@@ -39,6 +39,6 @@ This reference may be helpful for determining which fuses to use for a motor: VE
    * https://docs.wpilib.org/en/stable/docs/hardware/hardware-basics/robot-battery.html#battery-best-practices
 * New/replace Battery connection: https://docs.wpilib.org/en/stable/docs/hardware/hardware-basics/robot-battery.html#battery-lead-lug-to-post-connection. Hint: use #10 bolt and **nylock** nut and **star lock** washer.
 * Ferrules Reference:
-
+![Ferrule](https://github.com/user-attachments/assets/9b311f52-4f02-4576-ac02-eafd79834013)
 
 # Other Resources
